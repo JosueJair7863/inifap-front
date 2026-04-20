@@ -1,24 +1,18 @@
-# inifap_frontend
+# INIFAP
 
-## Project setup
-```
-npm install
-```
+# Sistema de Gestión de Plantas en Conservación 🌱 
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+Este proyecto es un sistema web diseñado para gestionar el mantenimiento y conservación de plantas en laboratorios. Permite registrar usuarios con diferentes roles, administrar plantas con códigos QR, registrar mantenimientos, generar reportes y gestionar protocolos de conservación.  
 
-### Compiles and minifies for production
-```
-npm run build
-```
+## Tecnologías utilizadas 🚀  
+- **Backend:** NestJS (TypeScript y TypeORM)  
+- **Frontend:** Vue.js (Vue 3, Vite, TailwindCSS)  
+- **Base de Datos:** PostgreSQL (Alojado en Supabase)  
+- **Control de Versiones:** Git y GitHub  
 
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+## Características principales 🔥  
+✔️ Autenticación y control de acceso por roles  
+✔️ Registro y escaneo de plantas con códigos QR  
+✔️ Historial de mantenimientos con imágenes y notas  
+✔️ Generación de reportes en PDF  
+✔️ Panel de administración intuitivo  
